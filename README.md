@@ -10,10 +10,11 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Dave640-creator&label=Profile+Views&color=00f5ff&style=for-the-badge&labelColor=0d1117" alt="Profile views"/>
   <img src="https://img.shields.io/github/followers/Dave640-creator?label=Followers&style=for-the-badge&color=bf00ff&labelColor=0d1117" alt="Followers"/>
+  <img src="https://img.shields.io/github/stars/Dave640-creator?label=Stars&style=for-the-badge&color=ff006e&labelColor=0d1117" alt="Stars"/>
   <img src="https://img.shields.io/badge/Status-Building%20Memoire-ff006e?style=for-the-badge&labelColor=0d1117" alt="Status"/>
 </p>
 
-<!-- TODO: replace the three placeholders below with your real links -->
+<!-- TODO: replace the placeholders below with your real links -->
 <p align="center">
   <a href="https://linkedin.com/in/YOUR-LINKEDIN-HANDLE">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
@@ -23,6 +24,9 @@
   </a>
   <a href="mailto:your-real-email@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://YOUR-PORTFOLIO-URL.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-00F5FF?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio"/>
   </a>
 </p>
 
@@ -50,7 +54,7 @@ const dave = {
 - 🌱 Learning AI & Machine Learning and better software design
 - 📱 I ship Flutter mobile apps and full-stack web apps
 - 💬 Ask me about web dev, Flutter, or getting started with AI
-- 📫 Reach me through the links above
+- ⚡ Fun fact: `console.log` is my debugger of choice
 
 ---
 
@@ -88,6 +92,12 @@ const dave = {
   </tr>
 </table>
 
+<p align="center">
+  <a href="https://github.com/Dave640-creator?tab=repositories">
+    <img src="https://img.shields.io/badge/See%20all%20repositories-0d1117?style=for-the-badge&logo=github&logoColor=00F5FF" alt="All repositories"/>
+  </a>
+</p>
+
 ---
 
 ## 🛠️ Tech Stack
@@ -98,6 +108,28 @@ const dave = {
 <p align="center">
   <img src="https://skillicons.dev/icons?i=mysql,sqlite,supabase,vercel,vscode,github,figma,canva" alt="Databases and tools"/>
 </p>
+
+### 📚 Skill Levels
+
+| Area | Skills | Level |
+|------|--------|-------|
+| 🌐 Frontend | HTML, CSS, JavaScript | ![](https://img.shields.io/badge/-Comfortable-00F5FF?style=flat-square&labelColor=0d1117) |
+| ⚙️ Backend | PHP, MySQL, Python | ![](https://img.shields.io/badge/-Comfortable-00F5FF?style=flat-square&labelColor=0d1117) |
+| 📱 Mobile | Flutter, Dart | ![](https://img.shields.io/badge/-Growing-BF00FF?style=flat-square&labelColor=0d1117) |
+| 🤖 AI / ML | Python, ML basics | ![](https://img.shields.io/badge/-Learning-FF006E?style=flat-square&labelColor=0d1117) |
+
+<!-- TODO: adjust the levels above so they match how you honestly rate yourself -->
+
+---
+
+## 🎯 Roadmap
+
+- [x] Build and ship web apps with PHP + MySQL
+- [x] Build mobile apps with Flutter
+- [ ] Finish and launch **Memoire**
+- [ ] Build my first AI-powered project
+- [ ] Learn more about machine learning fundamentals
+- [ ] Contribute to open-source projects
 
 ---
 
@@ -131,6 +163,12 @@ const dave = {
 </details>
 
 ---
+
+## 🤝 Let's Connect
+
+I'm open to **collaborations**, **freelance projects**, and **internship opportunities**. If you have an idea for a web or mobile app, or you just want to talk code, message me through any of the links at the top.
+
+<!-- TODO: remove or edit the sentence above if it doesn't match what you're open to -->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5ff,50:bf00ff,100:ff006e&height=100&section=footer" width="100%" alt="Footer"/>
